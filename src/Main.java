@@ -3,13 +3,9 @@ public class Main {
     public static void main(String[] args) {
 
 
-        //Operadores ternarios
+        //Curso Java Core
 
-        byte idade = 18;
 
-        String status = (idade >= 18)?"Aprovado":"Reprovado";
-
-        System.out.println(status);
 
 
     }
