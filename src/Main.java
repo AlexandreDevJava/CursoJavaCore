@@ -4,25 +4,18 @@ public class Main {
     public static void main(String[] args) {
 
 
-        //Media
+        //Comparação
 
-        Scanner entrada = new Scanner(System.in);
+        Scanner entrada = new Scanner (System.in);
 
-        System.out.print("Nota 1° Bimestre: ");
-        double nota1= entrada.nextDouble();
-        System.out.print("Nota 2° Bimestre: ");
-        double nota2 = entrada.nextDouble();
-        System.out.print("Nota 3° Bimestre: ");
-        double nota3 = entrada.nextDouble();
-        System.out.print("Nota 4° Bimestre: ");
-        double nota4 = entrada.nextDouble();
+        int n1;
 
+        System.out.println("Digite o numero: ");
+        n1 = entrada.nextInt();
 
-        double media = (nota1 + nota2 + nota3 + nota4) / 4;
-        System.out.println("Média: " + media);
-
-        if (media >= 7){System.out.print("Aprovado");}
-        else{System.out.print("Reprovado");}
+        if(n1>0){System.out.println("Positivo");}
+            if(n1<0){System.out.println("Negativo");}
+                if(n1==0) {System.out.println("Zero");}
 
 
     }
