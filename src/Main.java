@@ -1,23 +1,34 @@
+
 import javax.swing.JOptionPane;
+import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
 
-        int nota = Integer.parseInt(JOptionPane.showInputDialog("Digite a nota do aluno:"));
+//        //for
+//        for (int n1 = 0; n1 <= 10; n1++) {
+//            JOptionPane.showMessageDialog(null, +n1);
+//        }
 
-        if(nota == 7)
-        {JOptionPane.showMessageDialog(null, "Aluno aprovado!");}
 
-        else if (nota == 8)
-        {JOptionPane.showMessageDialog(null, "Aluno aprovado com boa nota!");}
+        //while
+//        Scanner scan = new Scanner(System.in);
+//        int n2 = scan.nextInt();
+//        int n3 = 0;
+//
+//        while (n2 != 0) {
+//            n3 = n3 + n2;
+//            n2 = scan.nextInt();
+//        }
+//        System.out.println(n3);
 
-        else if (nota == 9)
-        {JOptionPane.showMessageDialog(null, "Aluno aprovado com otima nota!");}
 
-        else if (nota == 10)
-        {JOptionPane.showMessageDialog(null, "Aluno aprovado com exelencia!");}
+        //do while
+        int n4 = 0;
 
-        else{JOptionPane.showMessageDialog(null, "Aluno Reprovado ;-;");}
+        do{System.out.println("ola"); n4++;}
+                while(n4 < 5);
+
 
 
     }
